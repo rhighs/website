@@ -21,7 +21,6 @@ function showVariant(name, { updateHistory = true } = {}) {
       url.searchParams.set("style", name);
       window.history.replaceState(null, "", url);
     } catch {
-      // The styles remain usable if browser history is unavailable.
     }
   }
 

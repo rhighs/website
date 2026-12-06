@@ -419,8 +419,8 @@
     },
     {
       "path": "home-variants.css",
-      "sha256": "27e36266364f6b88285ab529cde5da85ccc21d74c4e055414e8213fb8e6b2c8c",
-      "bytes": 11193
+      "sha256": "db6c8ed3eb67312673d0236a2f76c205e5d86b1c3924feb37e5a26589af4f3f6",
+      "bytes": 10823
     },
     {
       "path": "home-variants.html",
@@ -429,8 +429,8 @@
     },
     {
       "path": "home-variants.js",
-      "sha256": "6dc6cb931d876b80a75bd7a5a422ab859fadd82c81392cb78dbca33173abf2fa",
-      "bytes": 1945
+      "sha256": "262a5136348ce7ca1e8d455c1b40c739c6333c65ce10548b34ca2feb05474def",
+      "bytes": 1877
     },
     {
       "path": "index.html",
@@ -469,8 +469,8 @@
     },
     {
       "path": "quote-variants.js",
-      "sha256": "8e37966eecd88fb8e4af496505550f7833f2779c9d8025c3fac34ae42b2a15e4",
-      "bytes": 1561
+      "sha256": "9700cec5f7abc142d8a43917c41ff283306cff88c9ba26d0b50885181dc6d6ab",
+      "bytes": 1492
     },
     {
       "path": "quotes/alan-watts-mol.html",
@@ -509,8 +509,8 @@
     },
     {
       "path": "style.css",
-      "sha256": "a831e44499e5235e1189852bcc8efc21c8a8a752b4b86a0ca1829ae9cec5cded",
-      "bytes": 12444
+      "sha256": "cc5e8a7872809eb3c8e31c94513d4c7e5ffd51acd09e0e487ebd7638af9d86dc",
+      "bytes": 14739
     }
   ]
 }

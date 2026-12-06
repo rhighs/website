@@ -253,7 +253,6 @@ samp {
   font-family: var(--site-font-mono);
 }
 
-/* Flatten IMD's document furniture and keep code on the site's dark ground. */
 .imd-document .imd-code,
 .imd-document .imd-image,
 .imd-document .imd-markdown pre,
@@ -282,7 +281,6 @@ samp {
     filter: invert(1) hue-rotate(180deg);
   }
 
-  /* Keep code readable before the Brightened theme script runs or without JS. */
   .imd-document
     .imd-code
     code:not([data-imd-theme="brightened"])
@@ -296,7 +294,6 @@ samp {
   }
 }
 
-/* Loose Markdown lists wrap each item in a paragraph; keep the list tight. */
 .imd-document .imd-markdown li > p {
   margin-block: 0;
 }
@@ -453,7 +450,6 @@ samp {
   transform: translateX(calc(-100% - var(--imd-space) * 8));
 }
 
-/* The outline reads like the site nav: quiet labels, color-only active state. */
 .site-main[data-section="posts"] .imd-outline {
   mask-image: none;
 }
@@ -558,7 +554,6 @@ samp {
   margin-block-start: 8px;
 }
 
-/* Quote pages keep the text open: no visible title, no card, no side rule. */
 .imd-markdown blockquote {
   position: relative;
   margin-inline: 0;
@@ -645,7 +640,6 @@ samp {
   line-height: 0;
 }
 
-/* Preserve the old misspelled fragment without drawing a second outline. */
 #talbe-of-contents,
 .legacy-fragment {
   position: absolute;
@@ -691,7 +685,6 @@ samp {
   }
 }
 
-/* The compact outline duplicates the sticky desktop outline. */
 .imd-outline-compact {
   display: none !important;
 }
