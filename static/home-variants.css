@@ -287,7 +287,6 @@ html[data-enhanced="true"] .variant[hidden] {
   font-size: 14px;
 }
 
-/* 1. The original composition, with only scale and rhythm tightened. */
 .variant--original-tight .site-head {
   min-height: 118px;
 }
@@ -298,7 +297,6 @@ html[data-enhanced="true"] .variant[hidden] {
   padding-block-start: clamp(52px, 8vw, 92px);
 }
 
-/* 2. The name becomes a quiet band above the same full-width artwork. */
 .variant--name-above .site-head {
   min-height: 82px;
   align-items: center;
@@ -329,7 +327,6 @@ html[data-enhanced="true"] .variant[hidden] {
   margin-block-end: 52px;
 }
 
-/* 3. The nav is the only loud change. Everything below keeps the original order. */
 .variant--larger-nav .site-head {
   width: var(--wide);
   min-height: 144px;
@@ -355,7 +352,6 @@ html[data-enhanced="true"] .variant[hidden] {
   font-size: clamp(3rem, 6vw, 5.7rem);
 }
 
-/* 4. Same bands, but the image becomes a dark ground for the name. */
 .variant--dark-banner .site-head {
   min-height: 102px;
   align-items: center;
@@ -394,7 +390,6 @@ html[data-enhanced="true"] .variant[hidden] {
   padding-block-start: 48px;
 }
 
-/* 5. Same sections, shifted into two columns after the banner. */
 .variant--offset-content .site-head {
   width: var(--wide);
   min-height: 118px;

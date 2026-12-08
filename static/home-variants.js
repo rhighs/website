@@ -24,7 +24,6 @@ function showVariant(name, { updateHistory = true } = {}) {
       url.searchParams.set("layout", name);
       window.history.replaceState(null, "", url);
     } catch {
-      // The preview still works if browser history is unavailable.
     }
   }
 

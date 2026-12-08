@@ -3,13 +3,16 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@10.30.3",
   "engines": {
-    "node": ">=22"
+    "node": ">=22",
+    "pnpm": ">=10.30.3"
   },
   "scripts": {
     "build": "imd-site build",
     "dev": "imd-site dev",
-    "test": "pnpm build && node --test test/*.test.mjs"
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "check": "ast-grep scan -c .ast-grep/sgconfig.yml --globs '!web.static/**' && node --test --test-skip-pattern='Markdown stays static' test/*.test.mjs"
   },
   "dependencies": {
     "imd-site": "file:../imd-site"

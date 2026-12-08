@@ -1,4 +1,3 @@
-/* Enforce rhighs/darkened for code, independent of the bundled highlight theme. */
 (() => {
   const DARKENED = {
     name: "darkened",
@@ -147,7 +146,6 @@
           code.innerHTML = (themed.children ?? []).map(render).join("");
           code.dataset.imdTheme = theme.name;
         } catch {
-          /* Keep the readable server-rendered code if highlighting fails. */
         } finally {
           delete code.dataset.imdTheming;
         }
